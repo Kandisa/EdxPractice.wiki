@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
 <!--
   * Please see the included README.md file for license terms and conditions.
@@ -32,7 +31,7 @@
             flores placenteras,<br>
             con ellas vuestro disgusto se disipa.
         </p>
-        <blockquote>Nezahualcóyotl</blockquote>       
+        <h2>Nezahualcóyotl</h2>       
     </pre>
 </body>
 </html>
